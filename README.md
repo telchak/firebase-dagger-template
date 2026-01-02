@@ -9,14 +9,34 @@ A minimal Angular SPA template for testing Firebase Hosting deployments with [Da
 - Space-themed landing page with Dagger logo
 - Ready for CI/CD testing
 
-## Usage
+## Getting Started
 
-### Local Development
+### Prerequisites
 
-```bash
-npm install
-npm start
-```
+- Node.js 20+ (recommended: use [nvm](https://github.com/nvm-sh/nvm))
+- npm 10+
+
+### Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/telchak/firebase-dagger-template.git
+   cd firebase-dagger-template
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm start
+   ```
+
+4. Open your browser at [http://localhost:4200](http://localhost:4200)
+
+The development server supports hot-reload, so any changes you make will automatically refresh in the browser.
 
 ### Build
 
@@ -54,6 +74,10 @@ The `firebase.json` is pre-configured for Angular SPA hosting:
   }
 }
 ```
+
+## Testing
+
+This template is used for integration testing of the [gcp-firebase Dagger module](https://github.com/certainty-labs/daggerverse/tree/main/gcp-firebase).
 
 ## License
 
